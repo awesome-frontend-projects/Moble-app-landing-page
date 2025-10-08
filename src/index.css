@@ -1,0 +1,92 @@
+/* fonts */
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz@9..40&family=Outfit:wght@600;700&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  --font-outfit: "Outfit", sans-serif;
+  --font-dmSans: "DM Sans", sans-serif;
+}
+
+body {
+  @apply font-dmSans font-normal;
+}
+
+@layer utilities {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-outfit leading-[1.1] text-balance;
+  }
+  .container {
+    @apply px-4 mx-auto w-full max-w-screen-xl sm:px-8 md:px-10 lg:px-20;
+  }
+  .section {
+    @apply pt-28 lg:pt-32;
+  }
+  button {
+    @apply cursor-pointer;
+  }
+  h1 {
+    font-size: 2rem;
+    font-size: clamp(
+      2rem,
+      1.3181818181818183rem + 3.4090909090909087vw,
+      3.875rem
+    );
+  }
+  h2 {
+    font-weight: 700;
+    font-size: 1.625rem;
+    font-size: clamp(
+      1.625rem,
+      1.2613636363636362rem + 1.8181818181818181vw,
+      2.625rem
+    );
+  }
+
+  p {
+    @apply text-gray-600 text-pretty;
+    font-size: 1rem;
+    font-size: clamp(
+      1rem,
+      0.9545454545454546rem + 0.22727272727272727vw,
+      1.125rem
+    );
+  }
+  .subtitle {
+    @apply text-purple-800 text-sm;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply px-6 py-2.5 rounded-full shadow-sm transition-colors;
+  }
+}
+
+@layer heroShape {
+  .custom-shape-divider-bottom-1756352250 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+  }
+
+  .custom-shape-divider-bottom-1756352250 svg {
+    position: relative;
+    top: 1px;
+    display: block;
+    width: calc(147% + 1.3px);
+    height: 185px;
+  }
+
+  .custom-shape-divider-bottom-1756352250 .shape-fill {
+    fill: #ffffff;
+  }
+}
